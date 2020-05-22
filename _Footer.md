@@ -1,0 +1,1 @@
+This product is licensed under the BSD-3-Clause - see the [LICENSE](LICENSE) for details.
