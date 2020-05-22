@@ -1,8 +1,8 @@
 # Welcome to the Salesforce Data Loader SFDX Plugin (SFDMU) !
 
-#### Visit the project repository: [https://github.com/forcedotcom/SFDX-Data-Move-Utility](https://github.com/forcedotcom/SFDX-Data-Move-Utility)
+#### View and download the source code: [https://github.com/forcedotcom/SFDX-Data-Move-Utility](https://github.com/forcedotcom/SFDX-Data-Move-Utility)
 
-#### Download the SFDMU Desktop GUI Application:   https://github.com/forcedotcom/SFDX-Data-Move-Utility-Desktop-App
+#### Download the helper SFDMU Desktop GUI Application:   https://github.com/forcedotcom/SFDX-Data-Move-Utility-Desktop-App
 
 ---
 
