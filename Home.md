@@ -36,6 +36,8 @@ This SFDX Plugin will help you to populate your org (scratch / dev / sandbox / p
 
 - Full **Person Account** support. Can process record sets contain mixed Business & Person Accounts.
 
+- Supports migration of **Notes & Attachments.**
+
 - Supports **record owner assignment**. If the source and the target orgs have the same list of users it can assign each record to the owner with the same Name Owner.Name (User.Name) External Id key.
 
 - Has built-in  **data anonymization feature**  to replace real source data (for example from  the Production environment)  with random values during updating the Target.
@@ -49,7 +51,6 @@ This SFDX Plugin will help you to populate your org (scratch / dev / sandbox / p
 - **User-friendly configuration.**  Fully configurable using simple JSON file.
 
 - **Fast performance.** Processes only a selected subset of records and fields that need to be inserted or updated and does not touch others.
-
   
 
 ### Use case.
